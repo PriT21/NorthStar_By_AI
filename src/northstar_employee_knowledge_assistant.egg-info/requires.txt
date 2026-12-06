@@ -1,0 +1,15 @@
+chromadb
+fastapi
+httpx
+langchain
+langchain-chroma
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-text-splitters
+pydantic
+pytest
+python-dotenv
+python-multipart
+streamlit
+uvicorn
